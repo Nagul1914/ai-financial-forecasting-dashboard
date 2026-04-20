@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+*.log
+*.png
+*.parquet
+.DS_Store
+venv/
+.venv/
+dist/
+build/
